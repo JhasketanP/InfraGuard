@@ -1,0 +1,6 @@
+{
+ "interval":5, "cpu":[70,90], "memory":[75,90], "disk":[80,95],
+ "breaches":2, "alert_cooldown":120, "services":["demo","nginx","ssh","mysql"],
+ "allowlist":["demo"], "automatic":false, "dry_run":true, "retry_seconds":15,
+ "max_attempts":3, "retention_days":14
+}
